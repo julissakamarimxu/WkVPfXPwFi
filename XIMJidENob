@@ -1,0 +1,24 @@
+```python
+import random
+
+# Generate a random list of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in descending order
+numbers.sort(reverse=True)
+
+# Print the sorted list
+print(numbers)
+
+# Calculate the sum of the numbers
+total = sum(numbers)
+
+# Print the sum
+print("Total:", total)
+
+# Generate a random number
+random_num = random.choice(numbers)
+
+# Print the random number
+print("Random number:", random_num)
+```
